@@ -64,6 +64,9 @@ web/public/ds-assets/
 .release_notes.md
 mini-swe-agent/
 
+# here.now local publish state (may contain claim tokens)
+.herenow/
+
 # Nix
 .direnv/
 .nix-stamps/
